@@ -1,0 +1,9 @@
+{
+    "name": "resume/builder",
+    "description": "Resume Builder Project",
+    "type": "project",
+    "require": {
+        "dompdf/dompdf": "^2.0"
+    },
+    "minimum-stability": "stable"
+}
